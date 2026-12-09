@@ -12,9 +12,10 @@ updates:
       # Matches engines ">=20"; bump together with the minimum Node version.
       - dependency-name: '@types/node'
         update-types: [version-update:semver-major]
-      # typescript-eslint does not support TypeScript 7 yet.
+      # openapi-typescript 7.13 peers on typescript ^5 and typescript-eslint
+      # does not support TypeScript 7 yet. Lift once both accept the next major.
       - dependency-name: typescript
-        versions: ['>=7']
+        versions: ['>=6']
   - package-ecosystem: github-actions
     directory: /
     schedule:
