@@ -1,3 +1,8 @@
+# 2.0.1
+
+- `axios` minimum raised to 1.22.0 (bug fixes in request validation and the fetch adapter; no API change).
+- README: corrected the comparison with the official `@keycloak/keycloak-admin-client`.
+
 # 2.0.0
 
 Rewritten for Keycloak 24, 25 and 26 (tested up to 26.8.1). Requires Node.js 20 or newer.
